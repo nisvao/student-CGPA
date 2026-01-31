@@ -24,8 +24,16 @@ public class student {
 
         student Sakib = new student("Sakib Mal", 37, 3.00f);
         student Judan = new student("Judan Sheikh", 67, 2.11f);
+        student Safi = new student("safi Mal", 37, 3.00f);
+        student Shawon = new student("Shawon Sheikh", 47, 4.00f);
+        student Sadia = new student("Sadia Sheikh", 37, 3.67f);
+        student Joya = new student("Joya Henna", 33, 3.67f);
 
         Sakib.showInfo();
         Judan.showInfo();
+        Safi.showInfo();
+        Shawon.showInfo();
+        Sadia.showInfo();
+        Joya.showInfo();
     }
 }
